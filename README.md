@@ -1,4 +1,4 @@
-# AI Doctor with Vision and Voice. 🩺👁️🗣️
+# AI Doctor with Vision and Voice. 
 
 **AI Doctor** is a multimodal application that acts as a virtual medical assistant. It combines **computer vision**, **speech recognition**, and **generative AI** to simulate a doctor's consultation. Users can upload medical images (e.g., skin conditions) and ask questions via voice. The AI analyzes the visuals and the audio query to provide a spoken response.
 
@@ -52,3 +52,4 @@ You must set up your API keys for the application to function.
 ```env
 GROQ_API_KEY="your_groq_api_key_here"
 ELEVENLABS_API_KEY="your_elevenlabs_api_key_here"
+
